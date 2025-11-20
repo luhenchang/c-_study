@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\wangfei\\soft\\visual_studio\\program\\c\u002B\u002B_study\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1218ED56-14AC-41CC-BC92-DB28E4D074B4}|c\u002B\u002B_study.vcxproj|D:\\wangfei\\soft\\visual_studio\\program\\c\u002B\u002B_study\\c\u002B\u002B_study.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1218ED56-14AC-41CC-BC92-DB28E4D074B4}|c\u002B\u002B_study.vcxproj|solutionrelative:c\u002B\u002B_study.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "c\u002B\u002B_study.cpp",
+              "DocumentMoniker": "D:\\wangfei\\soft\\visual_studio\\program\\c\u002B\u002B_study\\c\u002B\u002B_study.cpp",
+              "RelativeDocumentMoniker": "c\u002B\u002B_study.cpp",
+              "ToolTip": "D:\\wangfei\\soft\\visual_studio\\program\\c\u002B\u002B_study\\c\u002B\u002B_study.cpp",
+              "RelativeToolTip": "c\u002B\u002B_study.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-20T08:02:05.905Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
